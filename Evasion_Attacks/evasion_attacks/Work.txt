@@ -1,0 +1,31 @@
+Evasion Attacks and Defense Mechanisms for Machine Learning-Based Web Phishing Classifiers
+
+
+IEEE Transaction on Machine Learning,Volume:12,Issue Date:8.February.2024
+
+
+Adversarial sample, DOM tree, evasion attack, phishing, similarity analysis.
+
+
+
+Evasion_Attacks
+
+
+evasion_attacks
+
+
+
+predict_web_phishing_type
+
+
+
+Members
+------
+
+url	
+length_url	
+length_hostname	
+domain_registration_length	
+domain_age	
+web_traffic
+Prediction
